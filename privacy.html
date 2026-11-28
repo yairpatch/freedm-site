@@ -40,7 +40,10 @@
             <h3>1. Zero Remote Data Collection</h3>
             <p>
               Neither the FreeDM desktop app nor the browser extension contains telemetry, tracking pixels, crash-reporting
-              beacons, or analytics SDKs. Download activity stays solely on your local Windows machine.
+              beacons, or analytics SDKs. Download activity stays solely on your local Windows machine. Only when you
+              explicitly click <strong>Install yt-dlp</strong> or <strong>Install ffmpeg</strong> does FreeDM connect
+              to GitHub Releases (<code>yt-dlp/yt-dlp</code>, <code>yt-dlp/FFmpeg-Builds</code>, or the
+              <code>gyan.dev</code> fallback mirror) to download the optional video engine binaries.
             </p>
           </div>
           <div class="card">
@@ -54,9 +57,10 @@
           <div class="card">
             <h3>3. Local Storage &amp; Automatic Cleanup</h3>
             <p>
-              Saved site credentials, proxy passwords, and in-progress cookies are encrypted at rest in
-              <code>%AppData%\FreeDM</code> using Windows DPAPI (scoped to your Windows user account). Captured session
-              cookies are automatically wiped from disk as soon as a download completes.
+              Saved site passwords, proxy passwords, and in-progress browser cookies are encrypted at rest in
+              <code>%AppData%\FreeDM</code> using Windows DPAPI (scoped to your Windows user account), while non-secret
+              settings such as usernames and hostnames are stored in local JSON files. Captured session cookies are
+              automatically wiped from disk as soon as a download completes.
             </p>
           </div>
         </div>
@@ -87,7 +91,7 @@
             </tr>
             <tr>
               <td><code>contextMenus</code></td>
-              <td>Adds "Download with FreeDM" and "Download all links with FreeDM" to your right-click menu.</td>
+              <td>Adds "Download with FreeDM", "Download video with FreeDM", and "Download all links with FreeDM" to your right-click menu.</td>
             </tr>
             <tr>
               <td><code>activeTab</code> &amp; <code>scripting</code></td>
