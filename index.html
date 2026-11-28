@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FreeDM — Free Multi-Segment Windows Download Manager</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="favicon.svg" alt="FreeDM Logo" />
+        <span>FreeDM</span>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#security">Security</a>
+        <a href="#downloads">Downloads &amp; SHA-256</a>
+        <a href="#extension">Browser Extension</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="pill">v1.0.0 &middot; Windows 10 / 11 (x64) &middot; 100% Free &amp; Clean-Room</div>
+        <h1>Fast, modern multi-segment downloads for Windows.</h1>
+        <p>
+          FreeDM accelerates HTTP &amp; HTTPS transfers with dynamic byte-range splitting, pause &amp; resume persistence,
+          scheduled queues, site grabbing, and seamless browser companion capture — with zero ads, trials, or nag screens.
+        </p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-Setup.exe">
+            Download Windows Installer (.exe)
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-portable.zip">
+            Portable ZIP
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-Browser-Extension-1.0.0.zip">
+            Browser Extension (.zip)
+          </a>
+        </div>
+        <div class="meta-note">
+          Self-contained Windows x64 installer &mdash; no administrator rights or separate .NET runtime install required.
+        </div>
+      </section>
+
+      <section id="features">
+        <h2 class="section-title">Built for speed &amp; everyday control</h2>
+        <p class="section-sub">Clean Fluent Dark &amp; Light interface paired with a resilient multi-stream engine.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Dynamic Segmented Engine</h3>
+            <p>Splits files across up to 32 concurrent byte-range connections writing directly via RandomAccess I/O with live work stealing.</p>
+          </div>
+          <div class="card">
+            <h3>Pause &amp; Resume Across Restarts</h3>
+            <p>Persists segment offsets atomically to disk and automatically falls back to single-stream mode when servers omit range support.</p>
+          </div>
+          <div class="card">
+            <h3>Browser Companion Extension</h3>
+            <p>Captures downloads automatically (including release/CDN redirects without extensions in the URL) for Chrome, Edge, and Brave.</p>
+          </div>
+          <div class="card">
+            <h3>Queues &amp; Scheduler</h3>
+            <p>Organize transfers into Main, Sync, or custom queues with concurrency limits, retries, and scheduled start/stop windows.</p>
+          </div>
+          <div class="card">
+            <h3>Batch Expansion &amp; Site Grabber</h3>
+            <p>Expand numbered/alphabetic URL ranges ([001-050], [a-z]) or crawl websites up to a chosen depth filtered by file extension.</p>
+          </div>
+          <div class="card">
+            <h3>Live Speed Limiter &amp; Dark/Light UI</h3>
+            <p>Throttle global or per-file bandwidth with a token bucket, minimize to system tray, and switch between Dark and Light Fluent themes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="security">
+        <h2 class="section-title">Hardened local security architecture</h2>
+        <p class="section-sub">Designed to protect your Windows system, credentials, and browser sessions.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>DPAPI Credential &amp; Cookie Encryption</h3>
+            <p>Saved site logins, proxy passwords, and captured browser cookies are encrypted at rest with Windows DPAPI and wiped upon completion.</p>
+          </div>
+          <div class="card">
+            <h3>Origin-Locked Bridge &amp; CSRF Guard</h3>
+            <p>The loopback HTTP bridge rejects untrusted website origins, requires extension headers, and strips silent/path overrides.</p>
+          </div>
+          <div class="card">
+            <h3>Cross-Origin Redirect &amp; MotW Protection</h3>
+            <p>Strips Cookie and Authorization headers on cross-origin redirects and applies Windows Mark-of-the-Web (ZoneId=3) to downloaded files.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="downloads">
+        <h2 class="section-title">Release Downloads &amp; SHA-256 Checksums</h2>
+        <p class="section-sub">Verify file integrity after downloading from <a href="https://github.com/yairpatch/freedm-site/releases/tag/v1.0.0">GitHub Releases (v1.0.0)</a>.</p>
+        <table class="checksum-table">
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Type</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-Setup.exe">FreeDM-1.0.0-win-x64-Setup.exe</a></td>
+              <td>Windows GUI Installer</td>
+              <td><code>6b65208b497c767502621fc8bc24919798a53f3f5650b6eaedd989bb7ad6f1a9</code></td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-portable.zip">FreeDM-1.0.0-win-x64-portable.zip</a></td>
+              <td>Portable Archive</td>
+              <td><code>9e9be29a8ff718fcd1c556b168384beea3b33725dc9a65f1c48116f2ec67fc63</code></td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-Browser-Extension-1.0.0.zip">FreeDM-Browser-Extension-1.0.0.zip</a></td>
+              <td>Chromium MV3 Extension</td>
+              <td><code>787eed4004abb67d78da35c44893c60659d5b39280d0c832938575868</code></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="meta-note">Full checksum file: <a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+      </section>
+
+      <section id="extension">
+        <h2 class="section-title">Browser Companion Setup (30 seconds)</h2>
+        <p class="section-sub">The Windows installer registers Native Messaging automatically. To load the extension in Chrome, Edge, or Brave:</p>
+        <div class="steps">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Install FreeDM</h3>
+            <p>Run <code>FreeDM-1.0.0-win-x64-Setup.exe</code> (leave <em>Register Browser Companion</em> checked).</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Open Extensions Page</h3>
+            <p>Visit <code>chrome://extensions</code> (or <code>edge://extensions</code>) and toggle on <strong>Developer mode</strong>.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Load Unpacked</h3>
+            <p>Click <strong>Load unpacked</strong> and select the <code>browser-extension</code> folder inside your FreeDM install directory.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>FreeDM Project &middot; Free Clean-Room Windows Download Manager</span>
+      <span>Hosted free on <a href="https://github.com/yairpatch/freedm-site">GitHub Pages</a></span>
+    </footer>
+  </div>
+</body>
+</html>
