@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — FreeDM &amp; FreeDM Browser Companion</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <a href="index.html" style="display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;">
+          <img src="favicon.svg" alt="FreeDM Logo" />
+          <span>FreeDM</span>
+        </a>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#downloads">Downloads</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom:28px;">
+        <div class="pill">Effective November 2026 &middot; Zero Telemetry &middot; Local-Only</div>
+        <h1>Privacy Policy</h1>
+        <p>
+          FreeDM and the FreeDM Browser Companion extension are designed to operate strictly on your own device.
+          We do not collect, transmit, sell, or share any personal data, browsing history, or analytics.
+        </p>
+      </section>
+
+      <section>
+        <div class="grid">
+          <div class="card">
+            <h3>1. Zero Remote Data Collection</h3>
+            <p>
+              Neither the FreeDM desktop app nor the browser extension contains telemetry, tracking pixels, crash-reporting
+              beacons, or analytics SDKs. Download activity stays solely on your local Windows machine.
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Strictly Local Browser-to-App Bridge</h3>
+            <p>
+              When you capture a download or media link, the extension forwards the URL, filename, referrer, and optional
+              session cookies exclusively to <code>127.0.0.1</code> (loopback) or the local stdio Native Messaging host
+              running on your own PC. The bridge validates the extension origin and blocks external websites.
+            </p>
+          </div>
+          <div class="card">
+            <h3>3. Local Storage &amp; Automatic Cleanup</h3>
+            <p>
+              Saved site credentials, proxy passwords, and in-progress cookies are encrypted at rest in
+              <code>%AppData%\FreeDM</code> using Windows DPAPI (scoped to your Windows user account). Captured session
+              cookies are automatically wiped from disk as soon as a download completes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Browser Extension Permissions Explained</h2>
+        <p class="section-sub">Every permission requested by <code>FreeDM Browser Companion</code> serves a specific local download handoff purpose:</p>
+        <table class="checksum-table">
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose (Local Only)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>downloads</code></td>
+              <td>Detects browser download events via <code>onDeterminingFilename</code> and cancels the browser transfer once handed off to FreeDM.</td>
+            </tr>
+            <tr>
+              <td><code>cookies</code></td>
+              <td>Reads cookies for the target download URL only when handing off a download so authenticated files succeed in FreeDM.</td>
+            </tr>
+            <tr>
+              <td><code>webRequest</code></td>
+              <td>Observes media response headers locally per tab to populate the "Detected Media on Tab" list in the extension popup.</td>
+            </tr>
+            <tr>
+              <td><code>contextMenus</code></td>
+              <td>Adds "Download with FreeDM" and "Download all links with FreeDM" to your right-click menu.</td>
+            </tr>
+            <tr>
+              <td><code>activeTab</code> &amp; <code>scripting</code></td>
+              <td>Collects links on the active page only when you click "Download all links with FreeDM".</td>
+            </tr>
+            <tr>
+              <td><code>nativeMessaging</code></td>
+              <td>Communicates with <code>FreeDM.MsgHost.exe</code> on your computer when launching FreeDM or falling back from the local bridge.</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Saves your extension preferences (auto-capture toggle, capture-all setting, extension filters) locally via <code>chrome.storage.local</code>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <div class="card">
+          <h3>4. Software License &amp; Warranty</h3>
+          <p>
+            FreeDM is provided free of charge under the <a href="https://github.com/yairpatch/freedm-site/blob/main/LICENSE">MIT License</a>,
+            "AS IS", without warranty of any kind. Users are responsible for complying with applicable laws and website
+            terms when downloading content from the internet.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>FreeDM Project &middot; Free Windows Download Manager</span>
+      <span>
+        <a href="index.html">Home</a> &middot;
+        <a href="https://github.com/yairpatch/freedm-site/blob/main/LICENSE">MIT License</a> &middot;
+        <a href="https://github.com/yairpatch/freedm-site">GitHub Releases</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
