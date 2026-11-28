@@ -25,36 +25,40 @@
 
     <main>
       <section class="hero">
-        <div class="pill">v1.0.0 &middot; Windows 10 / 11 (x64) &middot; 100% Free</div>
+        <div class="pill">v1.1.0 &middot; Windows 10 / 11 (x64) &middot; 100% Free</div>
         <h1>Fast, modern multi-segment downloads for Windows.</h1>
         <p>
-          FreeDM accelerates HTTP &amp; HTTPS transfers with dynamic byte-range splitting, pause &amp; resume persistence,
-          scheduled queues, site grabbing, and seamless browser companion capture — with zero ads, trials, or nag screens.
+          FreeDM accelerates HTTP, HTTPS, and HLS video stream transfers with dynamic byte-range splitting, pause &amp; resume persistence,
+          scheduled queues, site grabbing, and seamless browser companion capture &mdash; with zero ads, trials, or nag screens.
         </p>
         <div class="cta-group">
-          <a class="btn btn-primary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-Setup.exe">
+          <a class="btn btn-primary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/FreeDM-1.1.0-win-x64-Setup.exe">
             Download Windows Installer (.exe)
           </a>
-          <a class="btn btn-secondary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-portable.zip">
+          <a class="btn btn-secondary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/FreeDM-1.1.0-win-x64-portable.zip">
             Portable ZIP
           </a>
-          <a class="btn btn-secondary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-Browser-Extension-1.0.0.zip">
+          <a class="btn btn-secondary" href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/FreeDM-Browser-Extension-1.1.0.zip">
             Browser Extension (.zip)
           </a>
         </div>
         <div class="meta-note">
           Self-contained Windows x64 installer &mdash; no administrator rights or separate .NET runtime install required.<br />
-          <em>SmartScreen notice:</em> v1.0.0 is currently unsigned, so Windows may show &ldquo;More info &rarr; Run anyway&rdquo;. Verify SHA-256 checksums below before running.
+          <em>SmartScreen notice:</em> v1.1.0 is currently unsigned, so Windows may show &ldquo;More info &rarr; Run anyway&rdquo;. Verify SHA-256 checksums below before running.
         </div>
       </section>
 
       <section id="features">
         <h2 class="section-title">Built for speed &amp; everyday control</h2>
-        <p class="section-sub">Clean Fluent Dark &amp; Light interface paired with a resilient multi-stream engine.</p>
+        <p class="section-sub">Clean Fluent Dark &amp; Light interface paired with a resilient multi-stream &amp; video engine.</p>
         <div class="grid">
           <div class="card">
             <h3>Dynamic Segmented Engine</h3>
             <p>Splits files across up to 32 concurrent byte-range connections writing directly via RandomAccess I/O with live work stealing.</p>
+          </div>
+          <div class="card">
+            <h3>Video &amp; HLS Stream Downloader</h3>
+            <p>Native concurrent non-DRM HLS (<code>.m3u8</code>) stream downloader plus optional 1-click <code>yt-dlp</code> &amp; <code>ffmpeg</code> setup for MP4, 4K/1080p, and MP3/M4A.</p>
           </div>
           <div class="card">
             <h3>Pause &amp; Resume Across Restarts</h3>
@@ -62,7 +66,7 @@
           </div>
           <div class="card">
             <h3>Browser Companion Extension</h3>
-            <p>Captures downloads automatically (including release/CDN redirects without extensions in the URL) for Chrome, Edge, and Brave.</p>
+            <p>Captures downloads automatically, detects page media streams (<code>HLS</code>, <code>MP4</code>, <code>WEBM</code>, <code>AUDIO</code>), and sends video pages in one click.</p>
           </div>
           <div class="card">
             <h3>Queues &amp; Scheduler</h3>
@@ -70,11 +74,7 @@
           </div>
           <div class="card">
             <h3>Batch Expansion &amp; Site Grabber</h3>
-            <p>Expand numbered/alphabetic URL ranges ([001-050], [a-z]) or crawl websites up to a chosen depth filtered by file extension.</p>
-          </div>
-          <div class="card">
-            <h3>Live Speed Limiter &amp; Dark/Light UI</h3>
-            <p>Throttle global or per-file bandwidth with a token bucket, minimize to system tray, and switch between Dark and Light Fluent themes.</p>
+            <p>Expand numbered/alphabetic URL ranges ([001-050], [a-z]), crawl websites by extension, throttle speed, and switch Dark/Light themes.</p>
           </div>
         </div>
       </section>
@@ -100,7 +100,7 @@
 
       <section id="downloads">
         <h2 class="section-title">Release Downloads &amp; SHA-256 Checksums</h2>
-        <p class="section-sub">Verify file integrity after downloading from <a href="https://github.com/yairpatch/freedm-site/releases/tag/v1.0.0">GitHub Releases (v1.0.0)</a>.</p>
+        <p class="section-sub">Verify file integrity after downloading from <a href="https://github.com/yairpatch/freedm-site/releases/tag/v1.1.0">GitHub Releases (v1.1.0)</a>.</p>
         <table class="checksum-table">
           <thead>
             <tr>
@@ -111,23 +111,23 @@
           </thead>
           <tbody>
             <tr>
-              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-Setup.exe">FreeDM-1.0.0-win-x64-Setup.exe</a></td>
+              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/FreeDM-1.1.0-win-x64-Setup.exe">FreeDM-1.1.0-win-x64-Setup.exe</a></td>
               <td>Windows GUI Installer</td>
-              <td><code>dfeae35619f9850c983b2471667d4445db145a3a8e5e76fbda2ae614af84422f</code></td>
+              <td><code>da1a596fcc5e807d6c47d32270054dc54ab70c34ac29a82e42a8e326fcfba0b2</code></td>
             </tr>
             <tr>
-              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-1.0.0-win-x64-portable.zip">FreeDM-1.0.0-win-x64-portable.zip</a></td>
+              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/FreeDM-1.1.0-win-x64-portable.zip">FreeDM-1.1.0-win-x64-portable.zip</a></td>
               <td>Portable Archive</td>
-              <td><code>2373da052e44db86c98f1bebc7f2cf889089b8813458626f4f502efa1ee485d2</code></td>
+              <td><code>4762e1becbbf77e8ec17e1889cdcc5f638d872fc65217753039e3ae58ed81b9b</code></td>
             </tr>
             <tr>
-              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/FreeDM-Browser-Extension-1.0.0.zip">FreeDM-Browser-Extension-1.0.0.zip</a></td>
+              <td><a href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/FreeDM-Browser-Extension-1.1.0.zip">FreeDM-Browser-Extension-1.1.0.zip</a></td>
               <td>Chromium MV3 Extension</td>
-              <td><code>787eed4004abb67d78da35c44893c60659d5b39280d0c832938575868</code></td>
+              <td><code>fe77e7d7e4af1096db80f10c0c817d52b54edee86e4d9a04a369b38017fecff0</code></td>
             </tr>
           </tbody>
         </table>
-        <p class="meta-note">Full checksum file: <a href="https://github.com/yairpatch/freedm-site/releases/download/v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+        <p class="meta-note">Full checksum file: <a href="https://github.com/yairpatch/freedm-site/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
       </section>
 
       <section id="extension">
@@ -137,7 +137,7 @@
           <div class="card">
             <div class="step-num">1</div>
             <h3>Install FreeDM</h3>
-            <p>Run <code>FreeDM-1.0.0-win-x64-Setup.exe</code> (leave <em>Register Browser Companion</em> checked).</p>
+            <p>Run <code>FreeDM-1.1.0-win-x64-Setup.exe</code> (leave <em>Register Browser Companion</em> checked).</p>
           </div>
           <div class="card">
             <div class="step-num">2</div>
